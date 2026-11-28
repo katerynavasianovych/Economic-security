@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Економічна безпека Фінляндії за 2022–2025 роки. ВВП, інфляція, безробіття, державний борг і дефіцит.">
+  <meta name="theme-color" content="#f8f6fa">
+  <title>Економічна безпека Фінляндії | Огляд 2022–2025</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="flag" aria-hidden="true"></span>Економічна безпека<span class="brand-country">Фінляндія</span></a>
+      <nav class="site-nav" aria-label="Основна навігація">
+        <a href="index.html">Про автора</a>
+        <a href="country.html" aria-current="page">Фінляндія</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="hero" aria-labelledby="country-title">
+      <div class="hero-copy">
+        <p class="period">Річні дані 2022–2025</p>
+        <h1 id="country-title">Економічна безпека <span>Фінляндії</span></h1>
+        <p class="hero-lead">Економіка відновила зростання після спаду 2023 року. Водночас державний борг і безробіття продовжили зростати.</p>
+        <a class="button" href="#dynamics">Переглянути динаміку <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-visual">
+        <div class="city-photo"></div>
+        <figcaption><span class="location-dot" aria-hidden="true"></span>Ринкова площа та гавань Гельсінкі</figcaption>
+      </figure>
+    </section>
+
+    <nav class="report-nav" aria-label="Розділи дослідження">
+      <a href="#overview">Огляд</a>
+      <a href="#dynamics">Показники</a>
+      <a href="#comparison">Пороги</a>
+      <a href="#risks">Загрози</a>
+      <a href="#sources">Джерела</a>
+    </nav>
+
+    <section class="section overview-section" id="overview" aria-labelledby="overview-title">
+      <div class="section-heading">
+        <h2 id="overview-title">Фінляндія у 2025 році</h2>
+      </div>
+      <dl class="metrics">
+        <div class="metric panel"><dt>Реальне зростання ВВП</dt><dd class="metric-value">+0,8<span>%</span></dd><dd class="note">+1,0% у 2024 році</dd></div>
+        <div class="metric panel"><dt>Інфляція за ГІСЦ</dt><dd class="metric-value">1,8<span>%</span></dd><dd class="note">1,0% у 2024 році</dd></div>
+        <div class="metric panel"><dt>Безробіття</dt><dd class="metric-value">9,7<span>%</span></dd><dd class="note">+1,3 в. п. за рік</dd></div>
+        <div class="metric panel"><dt>Державний борг</dt><dd class="metric-value">88,4<span>%</span></dd><dd class="note">Від ВВП, +5,9 в. п. за рік</dd></div>
+      </dl>
+      <div class="country-profile panel">
+        <div>
+          <h3>Коротко про країну</h3>
+          <p>Фінляндія — парламентська республіка в Північній Європі. Країна вступила до ЄС у 1995 році та входить до єврозони з 1999 року.</p>
+        </div>
+        <dl class="country-facts">
+          <div><dt>Столиця</dt><dd>Гельсінкі</dd></div>
+          <div><dt>Населення на 31.12.2025</dt><dd>5&nbsp;652&nbsp;881</dd></div>
+          <div><dt>Валюта</dt><dd>Євро</dd></div>
+          <div><dt>Офіційні мови</dt><dd>Фінська, шведська</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="dynamics" aria-labelledby="dynamics-title">
+      <div class="section-heading">
+        <h2 id="dynamics-title">Динаміка показників</h2>
+        <p>Чотири повні календарні роки</p>
+      </div>
+
+      <figure class="panel chart-card" id="chart-card" hidden>
+        <div class="metric-options" role="group" aria-label="Показник на графіку">
+          <button type="button" data-metric="growth" aria-pressed="true">Зростання ВВП</button>
+          <button type="button" data-metric="gdp" aria-pressed="false">Номінальний ВВП</button>
+          <button type="button" data-metric="inflation" aria-pressed="false">Інфляція</button>
+          <button type="button" data-metric="unemployment" aria-pressed="false">Безробіття</button>
+          <button type="button" data-metric="debt" aria-pressed="false">Держборг</button>
+          <button type="button" data-metric="deficit" aria-pressed="false">Дефіцит</button>
+        </div>
+        <div class="chart-main">
+          <div class="chart-heading">
+            <h3 id="chart-title">Реальне зростання ВВП</h3>
+            <span id="chart-unit">% до попереднього року</span>
+          </div>
+          <canvas id="chart" role="img" aria-label="Реальне зростання ВВП за 2022–2025 роки">Числові значення наведено в таблиці під графіком.</canvas>
+        </div>
+        <figcaption id="chart-caption" aria-live="polite">2022 – 0,6%; 2023 – −1,2%; 2024 – 1,0%; 2025 – 0,8%.</figcaption>
+      </figure>
+
+      <div class="panel table-card">
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Таблиця річних показників Фінляндії">
+          <table id="annual-data">
+            <caption>Річні показники Фінляндії, 2022–2025</caption>
+            <thead>
+              <tr>
+                <th scope="col">Рік</th>
+                <th scope="col">ВВП<br><span>млрд євро</span></th>
+                <th scope="col">Реальне зростання ВВП<br><span>%</span></th>
+                <th scope="col">Інфляція ГІСЦ<br><span>%</span></th>
+                <th scope="col">Безробіття<br><span>% робочої сили</span></th>
+                <th scope="col">Держборг<br><span>% ВВП</span></th>
+                <th scope="col">Дефіцит<br><span>% ВВП</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">2022</th><td>265,7</td><td>0,6</td><td>7,2</td><td>6,8</td><td>74,1</td><td>0,2</td></tr>
+              <tr><th scope="row">2023</th><td>272,7</td><td>−1,2</td><td>4,3</td><td>7,2</td><td>77,2</td><td>3,0</td></tr>
+              <tr><th scope="row">2024</th><td>276,2*</td><td>1,0*</td><td>1,0</td><td>8,4</td><td>82,5</td><td>4,4</td></tr>
+              <tr><th scope="row">2025</th><td>281,8*</td><td>0,8*</td><td>1,8</td><td>9,7</td><td>88,4</td><td>3,8</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">* Попередні оцінки ВВП Statistics Finland станом на 18.09.2026. Дефіцит показано додатним числом. Дані боргу й дефіциту з жовтневого випуску Eurostat за 2026 рік.</p>
+      </div>
+
+      <div class="analysis-grid">
+        <article class="panel analysis-card">
+          <h3>Випуск і ціни</h3>
+          <p>У 2023 році реальний ВВП скоротився на 1,2%, хоча номінальний ВВП зріс. У 2024–2025 роках реальний випуск знову зростав, але темп сповільнився з 1,0% до 0,8%. Середньорічна інфляція знизилася з 7,2% у 2022 році до 1,8% у 2025-му.</p>
+        </article>
+        <article class="panel analysis-card">
+          <h3>Зайнятість і держфінанси</h3>
+          <p>Безробіття зросло з 6,8% до 9,7%, а борг — з 74,1% до 88,4% ВВП. У 2025 році дефіцит скоротився на 0,6 в. п., проте країна все ще витрачала більше, ніж отримувала доходів, а боргове навантаження зросло.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="comparison" aria-labelledby="comparison-title">
+      <div class="section-heading"><h2 id="comparison-title">Пороги та орієнтири</h2></div>
+      <div class="panel table-card">
+        <div class="table-scroll comparison-table" tabindex="0" role="region" aria-label="Порівняння показників із порогами та орієнтирами">
+          <table>
+            <caption>Показники за 2025 рік</caption>
+            <thead><tr><th scope="col">Показник</th><th scope="col">Фінляндія</th><th scope="col">Поріг або орієнтир</th><th scope="col">Відхилення</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Державний борг</th><td>88,4% ВВП</td><td>60% ВВП · критерій ЄС</td><td class="attention">На 28,4 в. п. вище</td></tr>
+              <tr><th scope="row">Дефіцит</th><td>3,8% ВВП</td><td>3% ВВП · критерій ЄС</td><td class="attention">На 0,8 в. п. вище</td></tr>
+              <tr><th scope="row">Інфляція за ГІСЦ</th><td>1,8%</td><td>2% · ціль ЄЦБ для єврозони</td><td>На 0,2 в. п. нижче</td></tr>
+              <tr><th scope="row">Безробіття</th><td>9,7%</td><td>6,0% · середнє ЄС за 2025 рік</td><td>На 3,7 в. п. вище</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">ЄЦБ встановлює ціль інфляції на середньостроковий період для єврозони в цілому. Середнє безробіття в ЄС наведено для порівняння. Для зростання ВВП поріг не застосовано.</p>
+      </div>
+      <p class="section-note">20 січня 2026 року Рада ЄС відкрила щодо Фінляндії процедуру надмірного дефіциту і рекомендувала усунути його до 2028 року. <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/01/20/stability-and-growth-pact-council-opens-excessive-deficit-procedure-for-finland/">Рішення Ради ЄС ↗</a></p>
+    </section>
+
+    <section class="section" id="risks" aria-labelledby="risks-title">
+      <div class="section-heading"><h2 id="risks-title">Основні загрози</h2></div>
+      <div class="risk-grid">
+        <article class="panel risk-card">
+          <h3>Зростання боргового навантаження</h3>
+          <p>Більший борг підвищує чутливість бюджету до вартості запозичень. Тривалий дефіцит обмежує можливість підтримувати економіку під час нового спаду.</p>
+        </article>
+        <article class="panel risk-card">
+          <h3>Слабкий ринок праці</h3>
+          <p>Безробіття досягло 9,7% попри відновлення випуску. Якщо воно залишиться високим, це стримуватиме споживчий попит і податкові надходження.</p>
+        </article>
+        <article class="panel risk-card">
+          <h3>Старіння населення</h3>
+          <p>За оцінкою ОЕСР, старіння підвищує довгострокові витрати на пенсії, медицину та догляд і створює тиск на бюджетні доходи.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="conclusion" aria-labelledby="conclusion-title">
+      <div>
+        <h2 id="conclusion-title">Висновок</h2>
+        <p>До кінця 2025 року Фінляндія відновила зростання й пройшла пік інфляції 2022 року. Найслабші місця економічної безпеки — державні фінанси та ринок праці. Позитивна динаміка ВВП у 2024–2025 роках поки не зупинила зростання боргу й безробіття.</p>
+      </div>
+      <aside>
+        <h3>Прогноз на 2026 рік</h3>
+        <p>Єврокомісія прогнозує зростання реального ВВП на 1,6%, безробіття на рівні 10,6% і борг 89,8% ВВП.</p>
+        <a href="https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/finland/economic-forecast-finland_en">Прогноз від 17.11.2026 ↗</a>
+      </aside>
+    </section>
+
+    <section class="section sources-section" id="sources" aria-labelledby="sources-title">
+      <div class="section-heading">
+        <h2 id="sources-title">Джерела й методика</h2>
+        <p>Перевірено 23 листопада 2026 року</p>
+      </div>
+      <dl class="source-list panel">
+        <div><dt>Профіль країни</dt><dd><a href="https://european-union.europa.eu/principles-countries-history/eu-countries/finland_en">Європейський Союз</a> · <a href="https://stat.fi/en/publication/cmg6f46k91y0e07w0qtdt6yl7">Statistics Finland · населення</a></dd></div>
+        <div><dt>ВВП</dt><dd><a href="https://stat.fi/en/statistics/ntp">Statistics Finland · національні рахунки</a>. Номінальний ВВП у поточних цінах, реальне зростання як зміна обсягу випуску.</dd></div>
+        <div><dt>Інфляція</dt><dd><a href="https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/4176.pdf">Eurostat · річні темпи за ГІСЦ</a>. Гармонізований індекс споживчих цін, зміна середньорічного індексу.</dd></div>
+        <div><dt>Безробіття</dt><dd><a href="https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=en">Eurostat · річний набір une_rt_a</a> · <a href="https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260610-3">порівняння з ЄС</a>. Частка безробітних у робочій силі віком 15–74 роки.</dd></div>
+        <div><dt>Борг і дефіцит</dt><dd><a href="https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-21102026-ap">Eurostat · випуск від 21.10.2026</a>. Валовий консолідований борг і дефіцит сектору загального державного управління у відсотках ВВП.</dd></div>
+        <div><dt>Пороги та ціль</dt><dd><a href="https://ec.europa.eu/eurostat/web/government-finance-statistics/excessive-deficit-procedure">Eurostat · фіскальні критерії</a> · <a href="https://www.ecb.europa.eu/mopo/strategy/strategy-review/ecb.strategyreview202506_strategy_statement.en.html">ЄЦБ · стратегія монетарної політики</a></dd></div>
+        <div><dt>Ризики та прогноз</dt><dd><a href="https://www.oecd.org/en/publications/oecd-economic-surveys-finland-2025_985d0555-en/full-report/firming-up-growth-and-consolidating-public-finances_75d0a1c7.html">ОЕСР · державні фінанси</a> · <a href="https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/finland/economic-forecast-finland_en">Єврокомісія · осінній прогноз 2026 року</a></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Автор <span data-author>—</span> <span class="footer-divider">·</span> 2026</p>
+      <p>Фото <a href="https://commons.wikimedia.org/wiki/File:Helsinki_Market_Square_and_the_harbor.jpg">Denis Koshelev</a> <span class="footer-divider">·</span> <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+    </div>
+  </footer>
+</body>
+</html>
